@@ -1,0 +1,2 @@
+Agile velocity is based on the user points completion and cycles.
+Burnout charts give us a time of when we are going to complete the project while looking at an average time completion.
